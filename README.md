@@ -5,6 +5,8 @@ Final-year project with two parts:
 1. **Research notebooks (`notebooks/`)**: predict a patient's diabetic retinopathy (DR) grade two years ahead from baseline clinical data and fundus photos.
 2. **Fovea (`app/`)**: a web prototype that grades an uploaded retinal fundus photo today (DR yes/no, grade 1-5, Grad-CAM heatmap). Live demo: https://fovea-otgc.onrender.com (free tier: the first load after a pause takes about a minute). Run and deploy steps are in [app/README.md](app/README.md).
 
+The two parts use different models and data, so their numbers differ: the notebooks use one baseline photo per patient (562 patients with usable labels), while Fovea trains on every labelled photo of both eyes at both visits (2,313 photos from 629 patients, split by patient into 1,616 train / 354 validation / 343 test photos).
+
 Research prototype, not a medical device. Data: Tianjin Medical University Eye Hospital longitudinal DR dataset (CC BY-NC 4.0, non-commercial use only); the dataset itself is not in this repository.
 
 ## Model Performance Comparison

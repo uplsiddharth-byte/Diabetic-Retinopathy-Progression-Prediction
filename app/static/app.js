@@ -107,5 +107,6 @@ fetch("/api/model-info").then((r) => r.json()).then((m) => {
     [pct(t.accuracy), "exact grade correct"],
     [t.quadratic_kappa.toFixed(2), "agreement with graders (weighted kappa)"],
   ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
-  $("n-img").textContent = (m.split.train + m.split.val + m.split.test).toLocaleString();
+  for (const [id, v] of [["n-train", m.split.train], ["p-train", m.split.patients.train], ["n-test", m.split.test], ["p-test", m.split.patients.test]])
+    $(id).textContent = v.toLocaleString();
 }).catch(() => { $("metrics").textContent = "Model information unavailable."; });
