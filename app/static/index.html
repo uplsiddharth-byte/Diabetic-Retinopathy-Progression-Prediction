@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RetinaCheck · Diabetic Retinopathy Screening Prototype</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand"><span class="logo" aria-hidden="true"></span>RetinaCheck</div>
+      <p class="tag">Upload a retinal fundus photo. The model checks for diabetic retinopathy and estimates its grade.</p>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card" aria-labelledby="up-h">
+      <h2 id="up-h">1. Upload a fundus photo</h2>
+      <label id="drop" class="drop" for="file">
+        <input id="file" type="file" accept="image/jpeg,image/png" class="sr-only">
+        <img id="preview" alt="" hidden>
+        <span id="drop-text"><strong>Drop an image here</strong> or click to choose<br><small>JPG or PNG, up to 10 MB</small></span>
+      </label>
+      <button id="analyse" class="btn" disabled>Analyse image</button>
+      <p id="error" class="error" role="alert"></p>
+    </section>
+
+    <section class="card" aria-labelledby="res-h" aria-live="polite">
+      <h2 id="res-h">2. Result</h2>
+      <div id="empty" class="empty">Your result will appear here.</div>
+      <div id="loading" class="empty" hidden><span class="spinner" aria-hidden="true"></span>Analysing…</div>
+      <div id="result" hidden>
+        <div id="verdict" class="verdict"></div>
+        <p class="grade-line"><span id="grade"></span><span id="conf" class="muted"></span></p>
+        <p id="miss" class="muted small" hidden></p>
+        <h3>Probability for each grade</h3>
+        <ul id="bars" class="bars"></ul>
+        <div class="viewer">
+          <div class="seg" role="group" aria-label="Image view">
+            <button id="v-img" class="on" aria-pressed="true">Photo</button>
+            <button id="v-cam" aria-pressed="false">Where the model looked</button>
+          </div>
+          <img id="shown" alt="Uploaded fundus photo, cropped">
+          <p class="muted small">Heatmap: red areas influenced the prediction most (Grad-CAM).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card wide" aria-labelledby="mod-h">
+      <h2 id="mod-h">About this model</h2>
+      <div id="metrics" class="stats"></div>
+      <p class="muted small">ResNet18 trained on <span id="n-img">…</span> graded fundus photos from the Tianjin Medical University Eye Hospital longitudinal DR dataset (CC BY-NC 4.0). Scores are on photos from patients the model never saw. Grades follow the dataset's 1–5 scale: 1 no apparent retinopathy, 2 mild, 3 moderate, 4 severe non-proliferative, 5 proliferative DR.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <strong>Research prototype, not a medical device.</strong> It can be wrong and must not be used for diagnosis or treatment decisions. See an eye-care professional for any concern. Uploaded images are analysed in memory and not stored.
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

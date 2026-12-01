@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+pillow
+opencv-python-headless
+numpy
+# training and tests only
+pandas
+openpyxl
+scikit-learn
+pytest
+httpx

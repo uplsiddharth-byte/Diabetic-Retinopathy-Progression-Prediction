@@ -1,0 +1,76 @@
+{
+  "trained": "2026-12-01",
+  "image_size": 512,
+  "best_val_kappa": 0.6067,
+  "dr_threshold": 0.44200000166893005,
+  "split": {
+    "train": 1616,
+    "val": 354,
+    "test": 343,
+    "patients": {
+      "train": 440,
+      "val": 94,
+      "test": 95
+    }
+  },
+  "laterality": {
+    "text_labelled": 738,
+    "cv_accuracy": 0.9959,
+    "unlabelled_pairs_opposite": "792/802",
+    "classifier_labelled": 1609,
+    "dropped_unsure": 65
+  },
+  "test": {
+    "n": 343,
+    "accuracy": 0.6647,
+    "balanced_accuracy": 0.3737,
+    "macro_f1": 0.3504,
+    "quadratic_kappa": 0.394,
+    "dr_sensitivity": 0.6286,
+    "dr_specificity": 0.7216,
+    "confusion_matrix": [
+      [
+        197,
+        35,
+        40,
+        0,
+        1
+      ],
+      [
+        16,
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        10,
+        4,
+        22,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        1
+      ]
+    ],
+    "per_grade_count": [
+      273,
+      28,
+      36,
+      2,
+      4
+    ]
+  }
+}

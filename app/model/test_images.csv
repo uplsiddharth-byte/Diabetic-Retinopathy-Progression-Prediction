@@ -1,0 +1,344 @@
+src,pid,time,side,grade,pred
+dataset/retinal-dr-longitudinal/baseline fundus images/00292/00292-8309.jpg,292,baseline,L,2,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00292/00292-8315.jpg,292,baseline,R,3,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00337/00337-8712.jpg,337,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00337/00337-8717.jpg,337,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/00441/00441-9790.jpg,441,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00441/00441-9798.jpg,441,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00493/00493-10544.jpg,493,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/00493/00493-10549.jpg,493,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00714/00714-12662.jpg,714,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00714/00714-12663.jpg,714,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00816/00816-13569.jpg,816,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/00816/00816-13573.jpg,816,baseline,R,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/00862/00862-13998.jpg,862,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00862/00862-14007.jpg,862,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00923/00923-14695.jpg,923,baseline,L,3,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00923/00923-14706.jpg,923,baseline,R,3,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00928/00928-14655.jpg,928,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/00928/00928-14661.jpg,928,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/00985/00985-15425.jpg,985,baseline,R,3,2
+dataset/retinal-dr-longitudinal/baseline fundus images/00985/00985-15432.jpg,985,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01036/01036-15932.jpg,1036,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/01036/01036-15938.jpg,1036,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01212/01212-17483.jpg,1212,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/01212/01212-17494.jpg,1212,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01222/01222-17625.jpg,1222,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01222/01222-17629.jpg,1222,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01255/01255-17845.jpg,1255,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01255/01255-17853.jpg,1255,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01542/01542-20422.jpg,1542,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/01542/01542-20429.jpg,1542,baseline,R,2,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01588/01588-20836.jpg,1588,baseline,R,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/01588/01588-20837.jpg,1588,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/01795/01795-22761.jpg,1795,baseline,R,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/01795/01795-22765.jpg,1795,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/02039/02039-25030.jpg,2039,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02039/02039-25037.jpg,2039,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02043/02043-25066.jpg,2043,baseline,R,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/02043/02043-25074.jpg,2043,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/02094/02094-25494.jpg,2094,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02094/02094-25500.jpg,2094,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02220/02220-26612.jpg,2220,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02220/02220-26618.jpg,2220,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02484/02484-28749.jpg,2484,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02484/02484-28755.jpg,2484,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02502/02502-28904.jpg,2502,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02641/02641-30161.jpg,2641,baseline,R,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/02641/02641-30165.jpg,2641,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02657/02657-30272.jpg,2657,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02657/02657-30279.jpg,2657,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02852/02852-31941.jpg,2852,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/02852/02852-31948.jpg,2852,baseline,R,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/02868/02868-32023.jpg,2868,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/02868/02868-32028.jpg,2868,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/02890/02890-32263.jpg,2890,baseline,R,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/02890/02890-32270.jpg,2890,baseline,L,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/02965/02965-32908.jpg,2965,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/02965/02965-32915.jpg,2965,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03171/03171-34653.jpg,3171,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03171/03171-34659.jpg,3171,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03258/03258-35389.jpg,3258,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03258/03258-35394.jpg,3258,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/03264/03264-35463.jpg,3264,baseline,R,2,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03264/03264-35468.jpg,3264,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/03271/03271-35553.jpg,3271,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03271/03271-35560.jpg,3271,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03566/03566-38103.jpg,3566,baseline,L,2,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03566/03566-38110.jpg,3566,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03634/03634-38657.jpg,3634,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03634/03634-38665.jpg,3634,baseline,R,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/03635/03635-38675.jpg,3635,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03635/03635-38682.jpg,3635,baseline,R,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/03637/03637-38691.jpg,3637,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03637/03637-38699.jpg,3637,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03638/03638-38666.jpg,3638,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03638/03638-38674.jpg,3638,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03639/03639-38700.jpg,3639,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03639/03639-38708.jpg,3639,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03643/03643-38725.jpg,3643,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03643/03643-38733.jpg,3643,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03704/03704-39273.jpg,3704,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03704/03704-39278.jpg,3704,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03783/03783-39921.jpg,3783,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03783/03783-39926.jpg,3783,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03845/03845-40449.jpg,3845,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/03845/03845-40454.jpg,3845,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03867/3867-40609.jpg,3867,baseline,R,3,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03867/3867-40613.jpg,3867,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03925/03925-41106.jpg,3925,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/03925/03925-41113.jpg,3925,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03942/03942-41303.jpg,3942,baseline,L,2,1
+dataset/retinal-dr-longitudinal/baseline fundus images/03998/03998-41768.jpg,3998,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/03998/03998-41775.jpg,3998,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04112/04112-42706.jpg,4112,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04112/04112-42711.jpg,4112,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04178/04178-43254.jpg,4178,baseline,R,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04178/04178-43261.jpg,4178,baseline,L,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04209/04209-43516.jpg,4209,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04209/04209-43522.jpg,4209,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04234/04234-43722.jpg,4234,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04234/04234-43728.jpg,4234,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04280/04280-44100.jpg,4280,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04280/04280-44108.jpg,4280,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04308/04308-44315.jpg,4308,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04308/04308-44318.jpg,4308,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04315/04315-44393.jpg,4315,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04315/04315-44400.jpg,4315,baseline,L,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04347/04347-44646.jpg,4347,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04347/04347-44653.jpg,4347,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04379/04379-44907.jpg,4379,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04379/04379-44913.jpg,4379,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04388/04388-45006.jpg,4388,baseline,R,3,2
+dataset/retinal-dr-longitudinal/baseline fundus images/04388/04388-45013.jpg,4388,baseline,L,3,2
+dataset/retinal-dr-longitudinal/baseline fundus images/04398/04398-45048.jpg,4398,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04398/04398-45058.jpg,4398,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04429/04429-45335.jpg,4429,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04429/04429-45342.jpg,4429,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04454/04454-45609.jpg,4454,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04454/04454-45614.jpg,4454,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04501/04501-45964.jpg,4501,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04501/04501-45971.jpg,4501,baseline,L,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04639/04639-47100.jpg,4639,baseline,R,2,2
+dataset/retinal-dr-longitudinal/baseline fundus images/04639/04639-47104.jpg,4639,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04677/04677-47409.jpg,4677,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04677/04677-47414.jpg,4677,baseline,L,2,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04777/04777-48284.jpg,4777,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04777/04777-48288.jpg,4777,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04811/04811-48590.jpg,4811,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/04811/04811-48592.jpg,4811,baseline,R,2,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04829/04829-48723.jpg,4829,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/04829/04829-48727.jpg,4829,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04892/04892-49287.jpg,4892,baseline,R,2,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04892/04892-49291.jpg,4892,baseline,L,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/04971/04971-49950.jpg,4971,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/04971/04971-49957.jpg,4971,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05001/05001-50249.jpg,5001,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05001/05001-50253.jpg,5001,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05053/05053-50747.jpg,5053,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/05053/05053-50748.jpg,5053,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05070/05070-50823.jpg,5070,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05070/5070-50831.jpg,5070,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05113/05113-51200.jpg,5113,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05113/5113-51201.jpg,5113,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05121/05121-51267.jpg,5121,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05355/05355-53232.jpg,5355,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/05355/05355-53237.jpg,5355,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05400/05400-53620.jpg,5400,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05400/5400-53623.jpg,5400,baseline,R,3,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05480/05480-54247.jpg,5480,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05480/5480-54250.jpg,5480,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05484/05484-54297.jpg,5484,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/05484/05484-54300.jpg,5484,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05595/05595-55171.jpg,5595,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/05595/05595-55175.jpg,5595,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05656/05656-55675.jpg,5656,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05656/05656-55679.jpg,5656,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/05717/05717-56382.jpg,5717,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/05717/05717-56387.jpg,5717,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/05981/05981-58442.jpg,5981,baseline,L,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/05981/05981-58449.jpg,5981,baseline,R,2,3
+dataset/retinal-dr-longitudinal/baseline fundus images/06047/06047-58939.jpg,6047,baseline,R,1,2
+dataset/retinal-dr-longitudinal/baseline fundus images/06047/06047-58942.jpg,6047,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/06082/06082-59271.jpg,6082,baseline,L,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/06082/06082-59278.jpg,6082,baseline,R,3,3
+dataset/retinal-dr-longitudinal/baseline fundus images/06084/06084-59262.jpg,6084,baseline,R,1,3
+dataset/retinal-dr-longitudinal/baseline fundus images/06084/06084-59270.jpg,6084,baseline,L,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/06151/06151-59809.jpg,6151,baseline,R,1,1
+dataset/retinal-dr-longitudinal/baseline fundus images/06151/6151-59814.jpg,6151,baseline,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1036_2.jpg,1036,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1036_4.jpg,1036,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1212_6.jpg,1212,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1212_9.jpg,1212,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1222_6.jpg,1222,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1222_7.jpg,1222,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1255_1.jpg,1255,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1255_2.jpg,1255,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1542_2.jpg,1542,followup,R,2,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1542_3.jpg,1542,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1588_5.jpg,1588,followup,R,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1795_4.jpg,1795,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/1795_5.jpg,1795,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2039_2.jpg,2039,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2039_6.jpg,2039,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2043_1.jpg,2043,followup,R,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2043_2.jpg,2043,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2094_11.jpg,2094,followup,R,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2094_6.jpg,2094,followup,L,3,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2220_3.jpg,2220,followup,R,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2220_5.jpg,2220,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2484_1.jpg,2484,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2484_2.jpg,2484,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2502_1.jpg,2502,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2502_2.jpg,2502,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2641_2.jpg,2641,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2641_4.jpg,2641,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2657_2.jpg,2657,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2657_3.jpg,2657,followup,R,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2852_2_20260109_224159.jpg,2852,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2852_4_20260109_224159.jpg,2852,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2868_2.jpg,2868,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2868_4.jpg,2868,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2890_3.jpg,2890,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2890_4.jpg,2890,followup,R,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2894_1_20260109_224158.jpg,2894,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2894_4_20260109_224158.jpg,2894,followup,R,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/292_1.jpg,292,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/292_3.jpg,292,followup,R,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2965_2.jpg,2965,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2965_4.jpg,2965,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2986_1.jpg,2986,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/2986_3.jpg,2986,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3171_2.jpg,3171,followup,R,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3171_5.jpg,3171,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3258_1_20260109_224110.jpg,3258,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3258_4_20260109_224110.jpg,3258,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3264_2.jpg,3264,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3264_3.jpg,3264,followup,R,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3271_3.jpg,3271,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3271_6.jpg,3271,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/337_3.jpg,337,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/337_6.jpg,337,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3566_1.jpg,3566,followup,L,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3566_5.jpg,3566,followup,R,3,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3634_1.jpg,3634,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3634_3.jpg,3634,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3635_2.jpg,3635,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3635_3.jpg,3635,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3637_3.jpg,3637,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3637_4.jpg,3637,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3638_3.jpg,3638,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3638_6.jpg,3638,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3704_3_20260109_224144.jpg,3704,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3704_4_20260109_224144.jpg,3704,followup,L,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3783_2.jpg,3783,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3783_6.jpg,3783,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3845_1.jpg,3845,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3845_2.jpg,3845,followup,R,1,5
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3867_4.jpg,3867,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3867_5.jpg,3867,followup,R,3,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3925_2.jpg,3925,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3925_5.jpg,3925,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3942_1.jpg,3942,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3942_3.jpg,3942,followup,L,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3998_4.jpg,3998,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/3998_5.jpg,3998,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4112_1.jpg,4112,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4112_6.jpg,4112,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4178_4.jpg,4178,followup,L,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4178_6.jpg,4178,followup,R,4,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4209_4.jpg,4209,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4209_5.jpg,4209,followup,L,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4234_1.jpg,4234,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4234_5.jpg,4234,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4308_2_20260109_224126.jpg,4308,followup,R,2,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4308_3_20260109_224126.jpg,4308,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4315_3.jpg,4315,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4315_4.jpg,4315,followup,R,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4347_1_20260109_224140.jpg,4347,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4347_3_20260109_224140.jpg,4347,followup,R,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4379_3.jpg,4379,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4379_5.jpg,4379,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4388_1.jpg,4388,followup,R,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4388_3.jpg,4388,followup,L,4,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4398_3.jpg,4398,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4398_4.jpg,4398,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/441_1.jpg,441,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/441_2.jpg,441,followup,L,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4429_2_20260109_224151.jpg,4429,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4429_5_20260109_224151.jpg,4429,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4454_6.jpg,4454,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4454_7.jpg,4454,followup,R,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4459_2.jpg,4459,followup,R,5,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4459_5.jpg,4459,followup,L,5,5
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4473_2.jpg,4473,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4473_3.jpg,4473,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4501_4.jpg,4501,followup,R,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4501_5.jpg,4501,followup,L,3,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4534_2.jpg,4534,followup,L,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4534_4.jpg,4534,followup,R,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4538_4.jpg,4538,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4538_6.jpg,4538,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4639_2.jpg,4639,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4639_4.jpg,4639,followup,R,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4677_3.jpg,4677,followup,L,2,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4677_4.jpg,4677,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4777_2.jpg,4777,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4777_3.jpg,4777,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4811_2.jpg,4811,followup,R,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4811_5.jpg,4811,followup,L,2,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4829_2.jpg,4829,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4829_4.jpg,4829,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4892_2.jpg,4892,followup,R,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4892_3.jpg,4892,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/493_2.jpg,493,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/493_6.jpg,493,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4971_1.jpg,4971,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/4971_2.jpg,4971,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5001_1.jpg,5001,followup,R,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5001_3.jpg,5001,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5053_1.jpg,5053,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5053_3.jpg,5053,followup,R,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5070_2.jpg,5070,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5070_3.jpg,5070,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5113_3.jpg,5113,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5113_4.jpg,5113,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5121_2.jpg,5121,followup,L,2,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5355_2.jpg,5355,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5355_3.jpg,5355,followup,R,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5387_3_20260109_224118.jpg,5387,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5387_4_20260109_224118.jpg,5387,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5400_2.jpg,5400,followup,R,3,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5400_4.jpg,5400,followup,L,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5432_2.jpg,5432,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5432_3.jpg,5432,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5480_1.jpg,5480,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5480_6.jpg,5480,followup,R,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5484_1.jpg,5484,followup,L,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5484_4.jpg,5484,followup,R,1,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5595_1_20260109_224115.jpg,5595,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5595_2.jpg,5595,followup,L,2,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5656_2.jpg,5656,followup,R,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5656_4.jpg,5656,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5846_1.jpg,5846,followup,L,5,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5846_4.jpg,5846,followup,R,5,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5981_1.jpg,5981,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/5981_4.jpg,5981,followup,R,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6047_3.jpg,6047,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6047_5.jpg,6047,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6082_2.jpg,6082,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6082_4.jpg,6082,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6084_3.jpg,6084,followup,R,2,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6084_4.jpg,6084,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6112_1.jpg,6112,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6112_4.jpg,6112,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6151_1.jpg,6151,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/6151_5.jpg,6151,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/714_14.jpg,714,followup,L,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/714_15.jpg,714,followup,R,1,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/816_1.jpg,816,followup,R,3,1
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/816_4.jpg,816,followup,L,2,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/923_10.jpg,923,followup,R,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/923_12.jpg,923,followup,L,3,3
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/985_1_20260109_224145.jpg,985,followup,L,1,2
+dataset/retinal-dr-longitudinal/2 year follow-up fundus images/985_3_20260109_224145.jpg,985,followup,R,1,1

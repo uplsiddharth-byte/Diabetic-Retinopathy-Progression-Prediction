@@ -8,14 +8,20 @@ All models were evaluated using the same patient-level test set of 113 patients,
 | Clinical Random Forest | 70.80% | 38.60% | 40.16% |
 | ResNet18 Aligned | 67.26% | 19.49% | 16.26% |
 | Combined Model Aligned | 67.26% | 20.56% | 18.57% |
+| *Baseline: always predict Grade 1* | *69.03%* | *20.00%* | *16.34%* |
+| *Baseline: no change (follow-up = baseline grade)* | *70.80%* | *42.86%* | *40.59%* |
 
 ### Key Findings
 
-- Clinical Random Forest achieved the highest accuracy (70.80%) and Macro F1-score (40.16%).
-- Logistic Regression achieved the highest balanced accuracy (40.32%).
-- ResNet18 struggled to identify minority severity grades.
+- Clinical Random Forest achieved the highest accuracy (70.80%) and Macro F1-score (40.16%) of the trained models.
+- Logistic Regression achieved the highest balanced accuracy of the trained models (40.32%).
+- The no-change baseline performs as well as the best model: the baseline grade is the strongest predictor of the two-year grade.
+- ResNet18 predicted Grade 1 for 109 of 113 test patients and struggled to identify minority severity grades. It was trained without class weights.
 - Multimodal fusion showed a small improvement over ResNet18 in balanced accuracy and Macro F1, but did not outperform the clinical models.
 - Class imbalance remains a major challenge, particularly for Grades 4 and 5.
+- Clinical results reproduce exactly; ResNet18 and fusion results vary slightly between runs because the PyTorch seed is not fixed.
+
+See [Diabetic_Retinopathy_Future_Severity_Report.md](Diabetic_Retinopathy_Future_Severity_Report.md) for full details.
 
 ### Dataset Split
 
@@ -23,6 +29,18 @@ All models were evaluated using the same patient-level test set of 113 patients,
 - Training patients: 449
 - Testing patients: 113
 - Severity categories: 5
+
+### How to Run
+
+1. Place the dataset at `dataset/retinal-dr-longitudinal/` (containing `Organized_Data of Patients.xlsx`, `corrected_manifest.csv`, and the two fundus image folders).
+2. Create an environment and install the dependencies: `pip install -r requirements.txt`.
+3. Open the notebooks from the `notebooks/` folder and run them in order:
+   - `01_dataset_audit.ipynb`: data checks, binary progression models, then the five-class severity models (retrains all models; ResNet18 training on CPU takes several minutes).
+   - `02_explainable_ai.ipynb`: SHAP and Grad-CAM on the saved binary progression models.
+   - `03_final_results.ipynb`: displays the final comparison table and confusion matrices.
+4. Optional data check: `python src/dataset_inspection.py`.
+
+Paths are relative to the project folder, so the code runs on Windows and macOS.
 
 ### Project Limitation
 

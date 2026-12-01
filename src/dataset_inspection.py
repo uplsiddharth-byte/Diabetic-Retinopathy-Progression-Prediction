@@ -2,7 +2,7 @@
 import pandas as pd
 import os
 
-BASE = r"C:\Datasets\retinal-dr-longitudinal"
+BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dataset", "retinal-dr-longitudinal")
 
 excel_path = os.path.join(
     BASE, "Organized_Data of Patients.xlsx"

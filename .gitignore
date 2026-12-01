@@ -39,6 +39,8 @@ models/*.pth
 models/*.joblib
 *.pt
 *.pth
+# the web app needs its weights to run from a fresh clone (45 MB)
+!app/model/*.pth
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
@@ -50,3 +52,6 @@ installed_packages_backup.txt
 # OS files
 .DS_Store
 Thumbs.db
+
+# Web app image cache (rebuilt by app/train_current_grade.py)
+app/cache/
