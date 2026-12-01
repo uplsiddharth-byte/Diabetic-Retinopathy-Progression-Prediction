@@ -1,4 +1,0 @@
-Model,Data Type,Accuracy,Precision,Recall,F1 Score,ROC-AUC
-Logistic Regression,Clinical Data,0.5478,0.1429,0.2727,0.186,0.4247
-Random Forest,Clinical Data,0.7304,0.2,0.1364,0.1622,0.4897
-ResNet18,Retinal Images,0.6783,0.2222,0.2727,0.2469,0.5621

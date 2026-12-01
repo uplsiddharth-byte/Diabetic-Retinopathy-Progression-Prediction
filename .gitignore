@@ -55,3 +55,7 @@ Thumbs.db
 
 # Web app image cache (rebuilt by app/train_current_grade.py)
 app/cache/
+
+# Local-only: assistant notes and the viva deck
+CLAUDE.md
+DR_Severity_Viva_Presentation.pptx

@@ -1,3 +1,12 @@
+# Diabetic Retinopathy: future severity prediction, and Fovea
+
+Final-year project with two parts:
+
+1. **Research notebooks (`notebooks/`)**: predict a patient's diabetic retinopathy (DR) grade two years ahead from baseline clinical data and fundus photos.
+2. **Fovea (`app/`)**: a web prototype that grades an uploaded retinal fundus photo today (DR yes/no, grade 1-5, Grad-CAM heatmap). Live demo: https://fovea-otgc.onrender.com (free tier: the first load after a pause takes about a minute). Run and deploy steps are in [app/README.md](app/README.md).
+
+Research prototype, not a medical device. Data: Tianjin Medical University Eye Hospital longitudinal DR dataset (CC BY-NC 4.0, non-commercial use only); the dataset itself is not in this repository.
+
 ## Model Performance Comparison
 
 All models were evaluated using the same patient-level test set of 113 patients, selected from a common dataset of 562 patients.
