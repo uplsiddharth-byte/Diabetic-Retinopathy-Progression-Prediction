@@ -61,4 +61,5 @@ def test_decide_verdict_and_grade_agree():
 
 def test_page_and_model_info():
     assert client.get("/").status_code == 200
+    assert client.get("/check").status_code == 200
     assert "test" in client.get("/api/model-info").json()

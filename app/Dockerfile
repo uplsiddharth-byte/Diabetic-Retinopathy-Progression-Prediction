@@ -1,5 +1,5 @@
 # For Hugging Face Spaces (Docker SDK). Build from the project root:
-#   docker build -f app/Dockerfile -t retinacheck .   &&   docker run -p 7860:7860 retinacheck
+#   docker build -f app/Dockerfile -t fovea .   &&   docker run -p 7860:7860 fovea
 FROM python:3.11-slim
 WORKDIR /srv
 RUN pip install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu \

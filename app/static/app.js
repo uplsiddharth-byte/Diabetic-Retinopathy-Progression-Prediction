@@ -20,8 +20,23 @@ function pick(f) {
   img.hidden = false;
   $("drop-text").hidden = true;
   $("analyse").disabled = false;
+  $("analyse").hidden = false;
+  $("again").hidden = true;
   show("empty");
 }
+
+$("again").addEventListener("click", () => {
+  file = null;
+  $("file").value = ""; // so picking the same file again still fires "change"
+  $("preview").hidden = true;
+  $("drop-text").hidden = false;
+  $("error").textContent = "";
+  $("analyse").disabled = true;
+  $("analyse").hidden = false;
+  $("again").hidden = true;
+  show("empty");
+  $("file").click();
+});
 
 $("file").addEventListener("change", (e) => pick(e.target.files[0]));
 const drop = $("drop");
@@ -68,6 +83,8 @@ function render(d) {
   images = { img: "data:image/png;base64," + d.image_png, cam: "data:image/png;base64," + d.gradcam_png };
   view("img");
   show("result");
+  $("analyse").hidden = true;
+  $("again").hidden = false;
 }
 
 function view(which) {

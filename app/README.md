@@ -1,4 +1,4 @@
-# RetinaCheck: DR screening prototype
+# Fovea: DR screening prototype
 
 Upload a retinal fundus photo. The app says whether it shows diabetic retinopathy (DR), estimates the grade (1–5), and shows a Grad-CAM heatmap of where the model looked.
 
@@ -36,7 +36,7 @@ To try it, upload photos listed in `app/model/test_images.csv`. The model never 
 3. Add this header to the Space's README:
    ```
    ---
-   title: RetinaCheck
+   title: Fovea
    sdk: docker
    app_port: 7860
    ---

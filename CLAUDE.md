@@ -96,7 +96,9 @@ pytest app/test_app.py              # 3 tests
   - `GET /` serves the page.
   - `GET /api/model-info` returns `metrics.json`.
   - `POST /api/predict` takes a multipart image, at most 10 MB, and returns 400 if it isn't an image. Images are processed in memory and never stored.
-- `static/index.html`, `style.css`, `app.js`: plain HTML/CSS/JS with no build step.
+- The site is called **Fovea** (renamed from RetinaCheck). Routes: `GET /` serves `static/landing.html` (+ `landing.css`, `landing.js`: the eyeball hero, DR facts paraphrased from the National Eye Institute, the grade ladder, and a call to action), and `GET /check` serves `static/check.html` (the upload tool).
+  - The hero eyeball is CSS + SVG with no 3D library. `landing.js` grows the veins from a fixed seed and makes the iris follow the pointer. The pupil shows `static/img/fundus.jpg` (dataset photo 00337-8712, a test-split patient, cropped with `crop_fundus`).
+- `static/check.html`, `style.css`, `app.js`: the upload tool, plain HTML/CSS/JS with no build step.
   - The page has an upload card, a result card (verdict, grade, per-grade probability bars, and a Photo / Grad-CAM toggle), a model-metrics card and a disclaimer.
   - CSS gotchas: keep the `[hidden] { display: none !important; }` rule. Do not reuse the `.top` class, because the header uses it.
 - `Dockerfile`: for Hugging Face Spaces, port 7860, CPU torch. **It has not been build-tested.**

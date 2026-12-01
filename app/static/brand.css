@@ -1,0 +1,21 @@
+/* Shared by both pages: self-hosted fonts (work offline) and the Fovea logo. */
+@font-face { font-family: "Great Vibes"; src: url("/static/fonts/great-vibes.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("/static/fonts/plus-jakarta-sans.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+
+.logo { display: inline-flex; align-items: center; gap: 12px; color: #f4f2ee; text-decoration: none; }
+.wordmark { font: 400 3rem/1 "Great Vibes", cursive; padding: 0 .12em .06em 0; }
+/* mini eyeball: sclera, blue iris, the retina photo as pupil, a glint */
+.logo-eye {
+  position: relative; flex: none; width: 40px; height: 40px; border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #fff, #e8e2dc 60%, #a8958f);
+  box-shadow: 0 4px 10px rgba(6,14,28,.4);
+}
+.logo-eye::before {
+  content: ""; position: absolute; inset: 24%; border-radius: 50%;
+  background: url("/static/img/fundus.jpg") center / 150% , #120a08;
+  box-shadow: 0 0 0 3px #4f7f9c, 0 0 0 4px #13243a, inset 0 0 4px 1px rgba(0,0,0,.8);
+}
+.logo-eye::after {
+  content: ""; position: absolute; left: 24%; top: 20%; width: 22%; height: 16%;
+  border-radius: 50%; background: rgba(255,255,255,.9);
+}

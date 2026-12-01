@@ -25,13 +25,18 @@ model.eval()
 with open(METRICS_PATH) as f:
     METRICS = json.load(f)
 
-app = FastAPI(title="DR Screening Prototype")
+app = FastAPI(title="Fovea: DR screening prototype")
 app.mount("/static", StaticFiles(directory=os.path.join(HERE, "static")), name="static")
 
 
 @app.get("/")
-def index():
-    return FileResponse(os.path.join(HERE, "static", "index.html"))
+def landing():
+    return FileResponse(os.path.join(HERE, "static", "landing.html"))
+
+
+@app.get("/check")
+def check():
+    return FileResponse(os.path.join(HERE, "static", "check.html"))
 
 
 @app.get("/api/model-info")

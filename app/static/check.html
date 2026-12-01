@@ -3,15 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RetinaCheck · Diabetic Retinopathy Screening Prototype</title>
+  <title>Fovea · Check a fundus photo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f4f2ee'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%233e6a8a'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%23c2512e'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/brand.css">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <div class="brand"><span class="logo" aria-hidden="true"></span>RetinaCheck</div>
-      <p class="tag">Upload a retinal fundus photo. The model checks for diabetic retinopathy and estimates its grade.</p>
+  <header class="top wrap">
+    <div class="bar">
+      <a class="logo" href="/" aria-label="Fovea home"><span class="logo-eye" aria-hidden="true"></span><span class="wordmark">Fovea</span></a>
+      <a class="back" href="/">Back to overview</a>
     </div>
+    <h1>Check a fundus photo</h1>
+    <p class="tag">Upload a retinal fundus photo. Fovea checks it for diabetic retinopathy and estimates its grade.</p>
   </header>
 
   <main class="wrap grid">
@@ -23,6 +27,10 @@
         <span id="drop-text"><strong>Drop an image here</strong> or click to choose<br><small>JPG or PNG, up to 10 MB</small></span>
       </label>
       <button id="analyse" class="btn" disabled>Analyse image</button>
+      <button id="again" class="ghost" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        New photo
+      </button>
       <p id="error" class="error" role="alert"></p>
     </section>
 
