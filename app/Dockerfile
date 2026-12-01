@@ -1,4 +1,4 @@
-# For Hugging Face Spaces (Docker SDK). Build from the project root:
+# For Render or Hugging Face Spaces (Docker). Build from the project root:
 #   docker build -f app/Dockerfile -t fovea .   &&   docker run -p 7860:7860 fovea
 FROM python:3.11-slim
 WORKDIR /srv
@@ -10,4 +10,5 @@ COPY app/model/current_grade_resnet18.pth app/model/metrics.json app/model/
 RUN useradd -m user
 USER user
 EXPOSE 7860
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "7860"]
+# Render sets $PORT; Hugging Face Spaces expects 7860
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]

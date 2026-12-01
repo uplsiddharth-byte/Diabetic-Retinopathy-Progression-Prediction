@@ -90,22 +90,16 @@ def predict_with_gradcam(model: nn.Module, crop: np.ndarray):
     Grad-CAM: same maths as notebooks/02_explainable_ai.ipynb (layer4[-1], mean
     gradients as channel weights, ReLU, jet colour map, 0.6/0.4 blend).
     """
-    acts, grads = [], []
-
-    def hook(_m, _i, out):
-        acts.append(out)
-        out.register_hook(grads.append)
-
-    h = model.layer4[-1].register_forward_hook(hook)
-    try:
-        x = TO_TENSOR(Image.fromarray(enhance(crop))).unsqueeze(0)
-        logits = model(x)
-        probs = torch.softmax(logits, 1)[0]
-        model.zero_grad()
-        logits[0, int(probs.argmax())].backward()
-    finally:
-        h.remove()
-    cam = torch.relu((grads[0].mean((2, 3), keepdim=True) * acts[0]).sum(1)).squeeze().detach().numpy()
+    x = TO_TENSOR(Image.fromarray(enhance(crop))).unsqueeze(0)
+    # Grad-CAM only needs gradients at layer4's output, so run the convolutions without a
+    # graph and track gradients from there on. Same numbers, ~100 MB less memory (fits a 512 MB host).
+    with torch.no_grad():
+        f = model.layer4(model.layer3(model.layer2(model.layer1(model.maxpool(model.relu(model.bn1(model.conv1(x))))))))
+    f.requires_grad_(True)
+    logits = model.fc(torch.flatten(model.avgpool(f), 1))
+    probs = torch.softmax(logits, 1)[0]
+    logits[0, int(probs.argmax())].backward()
+    cam = torch.relu((f.grad.mean((2, 3), keepdim=True) * f).sum(1)).squeeze().detach().numpy()
     if cam.max() > 0:
         cam = cam / cam.max()
     heat = cv2.applyColorMap(np.uint8(255 * cv2.resize(cam, crop.shape[1::-1])), cv2.COLORMAP_JET)

@@ -1,0 +1,12 @@
+# Render Blueprint: New > Blueprint > pick this repo. Builds app/Dockerfile from the repo root.
+services:
+  - type: web
+    name: fovea
+    runtime: docker
+    dockerfilePath: ./app/Dockerfile
+    dockerContext: .
+    plan: free            # 512 MB RAM: tight for PyTorch; the Grad-CAM change in model_utils keeps it under
+    healthCheckPath: /api/model-info
+    envVars:
+      - key: OMP_NUM_THREADS   # one CPU thread: less memory, and the free tier has a fraction of a core
+        value: "1"

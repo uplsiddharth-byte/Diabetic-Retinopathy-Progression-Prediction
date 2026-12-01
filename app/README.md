@@ -29,7 +29,16 @@ pytest app/test_app.py
 
 To try it, upload photos listed in `app/model/test_images.csv`. The model never saw these during training.
 
+## Deploy to Render (free)
+
+1. Push the repo to GitHub (the `.pth` weights are tracked, 45 MB).
+2. On render.com: **New > Blueprint**, connect the repo, and apply. `render.yaml` at the repo root does the rest.
+3. The free plan has 512 MB RAM and sleeps when idle (the first visit after a pause takes about a minute).
+
 ## Deploy to Hugging Face Spaces (Docker)
+
+Docker Spaces on the free CPU tier now need a Hugging Face PRO subscription (HTTP 402 otherwise).
+
 
 1. Create a Space with the **Docker** SDK.
 2. Copy `app/` into it (keeping the `app/` folder) and move `app/Dockerfile` to the Space root. Then change the `COPY` lines' source paths if needed.

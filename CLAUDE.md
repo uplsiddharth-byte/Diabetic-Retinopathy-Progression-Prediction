@@ -101,7 +101,7 @@ pytest app/test_app.py              # 3 tests
 - `static/check.html`, `style.css`, `app.js`: the upload tool, plain HTML/CSS/JS with no build step.
   - The page has an upload card, a result card (verdict, grade, per-grade probability bars, and a Photo / Grad-CAM toggle), a model-metrics card and a disclaimer.
   - CSS gotchas: keep the `[hidden] { display: none !important; }` rule. Do not reuse the `.top` class, because the header uses it.
-- `Dockerfile`: for Hugging Face Spaces, port 7860, CPU torch. **It has not been build-tested.**
+- `Dockerfile`: for Render (reads `$PORT`) and Hugging Face Spaces (7860), CPU torch. **It has not been build-tested.**
 - `README.md`: run and deploy steps.
 
 ### Current model performance
@@ -120,7 +120,7 @@ The model is weak on Grades 4 and 5: only 31 and 28 such photos exist in total. 
 
 ### Not done yet
 
-- Deploying to Hugging Face Spaces. This needs the user's Hugging Face account; ask before uploading anything.
+- Deploying: Hugging Face Docker Spaces need PRO (402 on free), so the target is **Render** (`render.yaml` at the repo root, free plan, 512 MB RAM: `predict_with_gradcam` runs the convs without a graph to fit). The user must connect Render to their GitHub repo; nothing is deployed until they do. The Dockerfile has not been build-tested (Docker wasn't running); the same file set was smoke-tested from a clean folder.
 - A real fundus/not-fundus classifier and image-quality checks. Today `looks_like_fundus()` is a heuristic (dark corners + red share) that rejects charts and everyday photos but passes dark-cornered reddish images.
 - A favicon (the page currently logs a harmless 404 for it).
 - The UI is deliberately basic; the user plans to polish it later.
